@@ -1,51 +1,238 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#ffffff">
-<meta name="description" content="Komal Kalam is an FMGE-qualified medical graduate and creative web designer with experience in freelance design, Canva, logo design and medical content creation.">
+<meta name="description" content="Komal Kalam is an FMGE-qualified medical graduate and creative web designer.">
 <title>Komal Kalam | Medical Graduate & Web Designer</title>
+
 <style>
 :root{--blue:#2563eb;--blue-dark:#1746b2;--ink:#14213d;--muted:#64748b;--line:#e7edf5;--pale:#f3f7ff}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
-header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.95);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:800;font-size:20px;white-space:nowrap}.brand span{color:var(--blue)}.navlinks{display:flex;gap:22px;align-items:center;font-size:14px;font-weight:600}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:10px;background:var(--blue);color:white;font-size:14px;font-weight:700;transition:.2s}.btn:hover{background:var(--blue-dark);transform:translateY(-2px)}.btn.secondary{background:white;color:var(--ink);border:1px solid var(--line)}
-.hero{padding:94px 0 86px;background:radial-gradient(circle at 82% 22%,#eaf1ff,transparent 30%),#fbfdff}.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:58px;align-items:center}.eyebrow,.kicker{color:var(--blue);font-size:12px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#22c55e;margin-right:8px}h1{font-size:clamp(42px,6vw,68px);line-height:1.05;letter-spacing:-3px;margin:22px 0}h1 em{font-style:normal;color:var(--blue)}.lead{font-size:18px;color:var(--muted);max-width:570px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.hero-note{margin-top:27px;color:#8491a5;font-size:12px}
-.visual{position:relative;min-height:390px;display:grid;place-items:center}.orb{position:absolute;width:340px;height:340px;border-radius:50%;background:linear-gradient(145deg,#e8f0ff,#f8fbff)}.mock{position:relative;width:min(390px,100%);background:white;border:1px solid var(--line);border-radius:18px;box-shadow:0 28px 70px rgba(27,55,105,.14);padding:18px;transform:rotate(2deg)}.mock-top{display:flex;gap:5px;margin-bottom:18px}.mock-top i{width:7px;height:7px;border-radius:50%;background:#d7dfeb}.mock-screen{background:#f4f7fc;padding:22px;border-radius:12px;min-height:245px}.mock-label{font-size:9px;color:var(--blue);font-weight:800}.mock-title{font-size:27px;font-weight:800;line-height:1.1;margin:13px 0}.mock-copy{font-size:10px;color:#748198}.mock-button{display:inline-block;margin-top:16px;background:var(--blue);color:white;padding:8px 12px;border-radius:5px;font-size:9px}.mock-cards{display:flex;gap:9px;margin-top:20px}.mock-cards span{height:58px;flex:1;border-radius:7px;background:#e3edff}.float{position:absolute;background:white;padding:12px 15px;border-radius:12px;box-shadow:0 12px 35px rgba(27,55,105,.1);font-size:12px;font-weight:700}.float b{color:var(--blue);font-size:16px}.float.one{left:-8px;bottom:50px}.float.two{right:-5px;top:52px}
-section{padding:82px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 44px}.section-head h2{font-size:clamp(30px,4vw,42px);letter-spacing:-1.6px;line-height:1.15;margin:12px 0}.section-head p{color:var(--muted)}
-.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{padding:27px;border:1px solid var(--line);border-radius:15px;transition:.2s}.service:hover{transform:translateY(-4px);box-shadow:0 16px 35px rgba(20,45,90,.07)}.ico{width:45px;height:45px;display:grid;place-items:center;background:var(--pale);border-radius:12px;color:var(--blue);font-size:21px}.service h3{margin:18px 0 8px}.service p{color:var(--muted);font-size:14px}
-.work-anchor{scroll-margin-top:90px}.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.project-card{overflow:hidden;border:1px solid var(--line);border-radius:18px;background:white;box-shadow:0 12px 32px rgba(20,45,90,.06);transition:.2s}.project-card:hover{transform:translateY(-5px);box-shadow:0 20px 42px rgba(20,45,90,.11)}.project-preview{display:block;width:100%;padding:0;overflow:hidden;background:#f4f7fc}.project-preview img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:top center;transition:transform .35s}.project-card:hover .project-preview img{transform:scale(1.025)}.project-info{padding:24px}.project-meta{color:var(--blue);font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase}.project-info h3{font-size:22px;margin:9px 0}.project-info p{font-size:14px;color:var(--muted);margin-bottom:18px}.project-actions .btn{padding:11px 15px}.project-note{font-size:11px;color:#8793a5;margin-top:12px}
-.about{background:#f7f9fd}.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:center}.about-card{position:relative;overflow:hidden;border-radius:20px;min-height:390px;display:flex;align-items:flex-end;box-shadow:0 20px 45px rgba(37,99,235,.18)}.about-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%}.about-overlay{position:relative;width:100%;padding:28px;background:linear-gradient(transparent,rgba(10,30,65,.78));color:white}.photo-caption{font-size:22px;font-weight:800}.about-text h2{font-size:36px;letter-spacing:-1.5px}.about-text p{color:var(--muted)}
-/* JOURNEY & EXPERIENCE */
-.journey{background:linear-gradient(180deg,#f8faff 0%,#fff 100%)}.journey-intro{max-width:760px;margin:-18px auto 38px;text-align:center;color:var(--muted)}.journey-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.journey-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:27px;box-shadow:0 12px 32px rgba(20,45,90,.045)}.journey-card h3{margin:0 0 18px;font-size:20px}.journey-item{position:relative;padding:0 0 20px 22px;border-left:2px solid #dbeafe;margin-left:7px}.journey-item:last-child{padding-bottom:0}.journey-item:before{content:"";position:absolute;left:-7px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 4px #eff6ff}.journey-item strong{display:block;font-size:15px}.journey-item span{display:block;color:var(--blue);font-size:12px;font-weight:700;margin:3px 0 5px}.journey-item p{margin:0;color:var(--muted);font-size:13px}.achievement-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}.achievement{padding:20px;border:1px solid var(--line);border-radius:15px;background:#fff}.achievement .symbol{width:40px;height:40px;display:grid;place-items:center;border-radius:11px;background:var(--pale);color:var(--blue);font-size:19px;margin-bottom:13px}.achievement strong{display:block;font-size:15px}.achievement p{font-size:12px;color:var(--muted);margin:5px 0 0}.skill-list{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}.skill-list span{padding:8px 12px;border-radius:30px;background:#eff6ff;color:#2456b7;font-size:12px;font-weight:700}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:24px;border:1px solid var(--line);border-radius:14px}.num{font-size:12px;color:var(--blue);font-weight:800}.step p{font-size:14px;color:var(--muted)}
-.cta{background:linear-gradient(120deg,#1746b2,#3478ef);color:white;border-radius:22px;padding:54px;text-align:center}.cta h2{font-size:clamp(30px,4vw,42px);margin:0 0 12px}.cta p{color:#dbeafe;margin:0 auto 25px;max-width:570px}.cta .btn{background:white;color:#1746b2}
-footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center}.social-icons{display:flex;align-items:center;gap:14px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.95);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-weight:800;font-size:20px;white-space:nowrap}
+.brand span{color:var(--blue)}
+.navlinks{display:flex;gap:18px;align-items:center;font-size:14px;font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:10px;background:var(--blue);color:white;font-size:14px;font-weight:700;transition:.2s;border:0;cursor:pointer}
+.btn:hover{background:var(--blue-dark);transform:translateY(-2px)}
+.btn.secondary{background:white;color:var(--ink);border:1px solid var(--line)}
+
+.hero{padding:94px 0 86px;background:radial-gradient(circle at 82% 22%,#eaf1ff,transparent 30%),#fbfdff}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:58px;align-items:center}
+.eyebrow,.kicker{color:var(--blue);font-size:12px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#22c55e;margin-right:8px}
+h1{font-size:clamp(42px,6vw,68px);line-height:1.05;letter-spacing:-3px;margin:22px 0}
+h1 em{font-style:normal;color:var(--blue)}
+.lead{font-size:18px;color:var(--muted);max-width:570px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.hero-note{margin-top:27px;color:#8491a5;font-size:12px}
+
+.visual{position:relative;min-height:390px;display:grid;place-items:center}
+.orb{position:absolute;width:340px;height:340px;border-radius:50%;background:linear-gradient(145deg,#e8f0ff,#f8fbff)}
+.mock{position:relative;width:min(390px,100%);background:white;border:1px solid var(--line);border-radius:18px;box-shadow:0 28px 70px rgba(27,55,105,.14);padding:18px;transform:rotate(2deg)}
+.mock-top{display:flex;gap:5px;margin-bottom:18px}
+.mock-top i{width:7px;height:7px;border-radius:50%;background:#d7dfeb}
+.mock-screen{background:#f4f7fc;padding:22px;border-radius:12px;min-height:245px}
+.mock-label{font-size:9px;color:var(--blue);font-weight:800}
+.mock-title{font-size:27px;font-weight:800;line-height:1.1;margin:13px 0}
+.mock-copy{font-size:10px;color:#748198}
+.mock-button{display:inline-block;margin-top:16px;background:var(--blue);color:white;padding:8px 12px;border-radius:5px;font-size:9px}
+.mock-cards{display:flex;gap:9px;margin-top:20px}
+.mock-cards span{height:58px;flex:1;border-radius:7px;background:#e3edff}
+.float{position:absolute;background:white;padding:12px 15px;border-radius:12px;box-shadow:0 12px 35px rgba(27,55,105,.1);font-size:12px;font-weight:700}
+.float b{color:var(--blue);font-size:16px}
+.float.one{left:-8px;bottom:50px}
+.float.two{right:-5px;top:52px}
+
+section{padding:82px 0}
+.section-head{text-align:center;max-width:680px;margin:0 auto 44px}
+.section-head h2{font-size:clamp(30px,4vw,42px);letter-spacing:-1.6px;line-height:1.15;margin:12px 0}
+.section-head p{color:var(--muted)}
+
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.service{padding:27px;border:1px solid var(--line);border-radius:15px;transition:.2s}
+.service:hover{transform:translateY(-4px);box-shadow:0 16px 35px rgba(20,45,90,.07)}
+.ico{width:45px;height:45px;display:grid;place-items:center;background:var(--pale);border-radius:12px;color:var(--blue);font-size:21px}
+.service h3{margin:18px 0 8px}
+.service p{color:var(--muted);font-size:14px}
+
+.work-anchor{scroll-margin-top:90px}
+.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.project-card{overflow:hidden;border:1px solid var(--line);border-radius:18px;background:white;box-shadow:0 12px 32px rgba(20,45,90,.06);transition:.2s}
+.project-card:hover{transform:translateY(-5px);box-shadow:0 20px 42px rgba(20,45,90,.11)}
+.project-preview{display:block;width:100%;padding:0;overflow:hidden;background:#f4f7fc}
+.project-preview img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:top center;transition:transform .35s}
+.project-card:hover .project-preview img{transform:scale(1.025)}
+.project-info{padding:24px}
+.project-meta{color:var(--blue);font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase}
+.project-info h3{font-size:22px;margin:9px 0}
+.project-info p{font-size:14px;color:var(--muted);margin-bottom:18px}
+.project-actions .btn{padding:11px 15px}
+.project-note{font-size:11px;color:#8793a5;margin-top:12px}
+
+/* CLIENT REVIEWS */
+.reviews{background:#f7f9fd}
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.review-card{background:white;border:1px solid var(--line);border-radius:17px;padding:27px;transition:.25s;box-shadow:0 8px 25px rgba(20,45,90,.035)}
+.review-card:hover{transform:translateY(-6px);box-shadow:0 18px 35px rgba(20,45,90,.09)}
+.stars{color:#e6a23c;font-size:19px;letter-spacing:3px;margin-bottom:16px}
+.review-card blockquote{margin:0 0 22px;color:#526078;font-size:14px;line-height:1.9}
+.reviewer{display:flex;align-items:center;gap:12px}
+.reviewer-avatar{width:43px;height:43px;border-radius:50%;display:grid;place-items:center;background:#eaf1ff;color:var(--blue);font-weight:800}
+.reviewer h3{font-size:14px;margin:0}
+.reviewer span{font-size:12px;color:#8b97a9}
+.review-disclaimer{text-align:center;color:#8793a5;font-size:11px;margin-top:24px}
+
+/* ABOUT */
+.about{background:#f7f9fd}
+.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:center}
+.about-card{position:relative;overflow:hidden;border-radius:20px;min-height:390px;display:flex;align-items:flex-end;box-shadow:0 20px 45px rgba(37,99,235,.18)}
+.about-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%}
+.about-overlay{position:relative;width:100%;padding:28px;background:linear-gradient(transparent,rgba(10,30,65,.78));color:white}
+.photo-caption{font-size:22px;font-weight:800}
+.about-text h2{font-size:36px;letter-spacing:-1.5px}
+.about-text p{color:var(--muted)}
+
+/* JOURNEY */
+.journey{background:linear-gradient(180deg,#f8faff 0%,#fff 100%)}
+.journey-intro{max-width:760px;margin:-18px auto 38px;text-align:center;color:var(--muted)}
+.journey-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.journey-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:27px;box-shadow:0 12px 32px rgba(20,45,90,.045)}
+.journey-card h3{margin:0 0 18px;font-size:20px}
+.journey-item{position:relative;padding:0 0 20px 22px;border-left:2px solid #dbeafe;margin-left:7px}
+.journey-item:last-child{padding-bottom:0}
+.journey-item:before{content:"";position:absolute;left:-7px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 4px #eff6ff}
+.journey-item strong{display:block;font-size:15px}
+.journey-item span{display:block;color:var(--blue);font-size:12px;font-weight:700;margin:3px 0 5px}
+.journey-item p{margin:0;color:var(--muted);font-size:13px}
+.achievement-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}
+.achievement{padding:20px;border:1px solid var(--line);border-radius:15px;background:#fff}
+.achievement .symbol{width:40px;height:40px;display:grid;place-items:center;border-radius:11px;background:var(--pale);color:var(--blue);font-size:19px;margin-bottom:13px}
+.achievement strong{display:block;font-size:15px}
+.achievement p{font-size:12px;color:var(--muted);margin:5px 0 0}
+.skill-list{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}
+.skill-list span{padding:8px 12px;border-radius:30px;background:#eff6ff;color:#2456b7;font-size:12px;font-weight:700}
+
+/* PROCESS */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.step{padding:24px;border:1px solid var(--line);border-radius:14px}
+.num{font-size:12px;color:var(--blue);font-weight:800}
+.step p{font-size:14px;color:var(--muted)}
+
+/* CONTACT */
+.cta{background:linear-gradient(120deg,#1746b2,#3478ef);color:white;border-radius:22px;padding:54px;text-align:center}
+.cta h2{font-size:clamp(30px,4vw,42px);margin:0 0 12px}
+.cta p{color:#dbeafe;margin:0 auto 25px;max-width:570px}
+.cta .btn{background:white;color:#1746b2}
+
+footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+.foot{display:flex;justify-content:space-between;gap:20px;align-items:center}
+.social-icons{display:flex;align-items:center;gap:14px}
 .social-icons a{width:44px;height:44px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;background:#fff;transition:.2s}
 .social-icons a:hover{background:var(--blue);border-color:var(--blue);transform:translateY(-4px)}
 .social-icons svg{width:21px;height:21px;fill:none;stroke:var(--blue);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .social-icons a:hover svg{stroke:#fff}
-@media(max-width:800px){.hero{padding:65px 0}.hero-grid,.about-grid{grid-template-columns:1fr;gap:30px}.visual{min-height:340px}.orb{width:290px;height:290px}.services{grid-template-columns:repeat(2,1fr)}.projects{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.about-card{min-height:300px}.achievement-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:560px){.wrap{width:calc(100% - 32px)}.nav{min-height:66px}.navlinks{gap:12px;font-size:12px}.navlinks a:not(.btn){display:none}.navlinks .btn{padding:10px 13px}h1{letter-spacing:-2px}.lead{font-size:16px}.visual{min-height:300px}.mock{max-width:330px}section{padding:64px 0}.services{grid-template-columns:1fr}.cta{padding:38px 22px}.foot{flex-direction:column;text-align:center}.journey-grid{grid-template-columns:1fr}.achievement-grid{grid-template-columns:1fr 1fr}.journey-card{padding:22px}}
+
+@media(max-width:800px){
+.hero{padding:65px 0}
+.hero-grid,.about-grid{grid-template-columns:1fr;gap:30px}
+.visual{min-height:340px}
+.orb{width:290px;height:290px}
+.services{grid-template-columns:repeat(2,1fr)}
+.projects{grid-template-columns:1fr}
+.steps{grid-template-columns:1fr}
+.about-card{min-height:300px}
+.achievement-grid{grid-template-columns:repeat(2,1fr)}
+.review-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:560px){
+.wrap{width:calc(100% - 32px)}
+.nav{min-height:66px}
+.navlinks{gap:12px;font-size:12px}
+.navlinks a:not(.btn){display:none}
+.navlinks .btn{padding:10px 13px}
+h1{letter-spacing:-2px}
+.lead{font-size:16px}
+.visual{min-height:300px}
+.mock{max-width:330px}
+section{padding:64px 0}
+.services,.review-grid{grid-template-columns:1fr}
+.cta{padding:38px 22px}
+.foot{flex-direction:column;text-align:center}
+.journey-grid{grid-template-columns:1fr}
+.achievement-grid{grid-template-columns:1fr 1fr}
+.journey-card{padding:22px}
+}
 </style>
 </head>
+
 <body>
-<header><div class="wrap nav">
+
+<header>
+<div class="wrap nav">
 <a class="brand" href="#home">Komal <span>Kalam.</span></a>
 <nav class="navlinks">
-<a href="#services">Services</a><a href="#work">Work</a><a href="#about">About</a><a href="#journey">Journey</a><a href="#process">Process</a><a class="btn" href="#contact">Let's talk</a>
-</nav></div></header>
+<a href="#services">Services</a>
+<a href="#work">Work</a>
+<a href="#reviews">Reviews</a>
+<a href="#about">About</a>
+<a href="#journey">Journey</a>
+<a href="#process">Process</a>
+<a class="btn" href="#contact">Let's talk</a>
+</nav>
+</div>
+</header>
+
 <main>
-<section class="hero" id="home"><div class="wrap hero-grid"><div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+<div class="wrap hero-grid">
+<div>
 <div class="eyebrow"><span class="dot"></span>Available for new projects</div>
 <h1>Thoughtful websites.<br><em>Stronger businesses.</em></h1>
 <p class="lead">I design clean, modern and mobile-friendly websites that help businesses make a confident first impression and turn visitors into enquiries.</p>
-<div class="actions"><a class="btn" href="#contact">Discuss your project ↗</a><a class="btn secondary" href="#services">Explore services</a></div>
+<div class="actions">
+<a class="btn" href="#contact">Discuss your project ↗</a>
+<a class="btn secondary" href="#services">Explore services</a>
+</div>
 <div class="hero-note">WEB DESIGN · RESPONSIVE DEVELOPMENT · DIGITAL EXPERIENCES</div>
-</div><div class="visual"><div class="orb"></div><div class="mock"><div class="mock-top"><i></i><i></i><i></i></div><div class="mock-screen"><div class="mock-label">YOUR BUSINESS, ONLINE</div><div class="mock-title">Make a great<br>first impression.</div><div class="mock-copy">A clear, beautiful website built around your business and your customers.</div><span class="mock-button">Explore more</span><div class="mock-cards"><span></span><span></span><span></span></div></div></div><div class="float one"><b>100%</b><br>Responsive layouts</div><div class="float two">Designed for <b>people</b></div></div>
-</div></section>
+</div>
 
-<section id="services"><div class="wrap"><div class="section-head"><div class="kicker">What I do</div><h2>Websites designed around your goals</h2><p>From a first online presence to a focused landing page, I create practical digital experiences for growing businesses.</p></div>
+<div class="visual">
+<div class="orb"></div>
+<div class="mock">
+<div class="mock-top"><i></i><i></i><i></i></div>
+<div class="mock-screen">
+<div class="mock-label">YOUR BUSINESS, ONLINE</div>
+<div class="mock-title">Make a great<br>first impression.</div>
+<div class="mock-copy">A clear, beautiful website built around your business and your customers.</div>
+<span class="mock-button">Explore more</span>
+<div class="mock-cards"><span></span><span></span><span></span></div>
+</div>
+</div>
+<div class="float one"><b>100%</b><br>Responsive layouts</div>
+<div class="float two">Designed for <b>people</b></div>
+</div>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+<div class="wrap">
+<div class="section-head">
+<div class="kicker">What I do</div>
+<h2>Websites designed around your goals</h2>
+<p>From a first online presence to a focused landing page, I create practical digital experiences for growing businesses.</p>
+</div>
 <div class="services">
 <article class="service"><div class="ico">⌂</div><h3>Business Websites</h3><p>Professional websites that explain what you do, build trust and make it easy for customers to reach you.</p></article>
 <article class="service"><div class="ico">♧</div><h3>Restaurant Websites</h3><p>Showcase your menu, food, location and contact details in a polished, mobile-friendly experience.</p></article>
@@ -53,59 +240,283 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 <article class="service"><div class="ico">✧</div><h3>Portfolio Websites</h3><p>Present your work, experience and personality with a clean and memorable online portfolio.</p></article>
 <article class="service"><div class="ico">▣</div><h3>Mobile-First Design</h3><p>Layouts that look and work smoothly across phones, tablets and desktop screens.</p></article>
 <article class="service"><div class="ico">↗</div><h3>Contact Integrations</h3><p>Simple ways for customers to call, message on WhatsApp, find your location or send an enquiry.</p></article>
-</div></div></section>
+</div>
+</div>
+</section>
 
-<section id="work" class="work-anchor"><div class="wrap"><div class="section-head"><div class="kicker">Selected work</div><h2>A few websites I've worked on</h2><p>Explore these website projects and see how thoughtful design can help different businesses present themselves online.</p></div>
+<!-- PROJECTS -->
+<section id="work" class="work-anchor">
+<div class="wrap">
+<div class="section-head">
+<div class="kicker">Selected work</div>
+<h2>A few websites I've worked on</h2>
+<p>Explore these website projects and see how thoughtful design can help different businesses present themselves online.</p>
+</div>
 <div class="projects">
-<article class="project-card"><a class="project-preview" href="https://aura-beauty-studio.komalkalam2.workers.dev/" target="_blank" rel="noopener" aria-label="View Aura Beauty Studio website"><img src="aura-preview.jpg" alt="Aura Beauty Studio website homepage preview" loading="lazy"></a><div class="project-info"><div class="project-meta">Beauty & Wellness · Website</div><h3>Aura Beauty Studio</h3><p>A beauty studio website designed to introduce the brand, present its services and make it easier for visitors to enquire.</p><div class="project-actions"><a class="btn" href="https://aura-beauty-studio.komalkalam2.workers.dev/" target="_blank" rel="noopener">View live website ↗</a></div><div class="project-note">Website showcase project</div></div></article>
-<article class="project-card"><a class="project-preview" href="https://sunshine-multispeciality.vercel.app/" target="_blank" rel="noopener" aria-label="View Sunshine Multispeciality website"><img src="sunshine-preview.jpg" alt="Sunshine Multispeciality website homepage preview" loading="lazy"></a><div class="project-info"><div class="project-meta">Healthcare · Website</div><h3>Sunshine Multispeciality</h3><p>A healthcare website concept that helps visitors explore the centre, understand its services and find ways to get in touch.</p><div class="project-actions"><a class="btn" href="https://sunshine-multispeciality.vercel.app/" target="_blank" rel="noopener">View live website ↗</a></div><div class="project-note">Website showcase project</div></div></article>
-</div></div></section>
 
-<section class="about" id="about"><div class="wrap about-grid"><div class="about-card"><img class="about-photo" src="komal.jpg" alt="Komal Kalam"><div class="about-overlay"><small>Medical graduate & creative web designer</small><div class="photo-caption">Komal Kalam</div></div></div>
-<div class="about-text"><div class="kicker">A little about me</div><h2>Hi, I'm Komal Kalam.</h2><p>I'm an FMGE-qualified medical graduate from Caspian University, Kazakhstan, with a creative interest in web design and digital communication. I enjoy bringing together structured thinking, visual creativity and practical problem-solving to create clear, user-friendly digital experiences.</p><p>Alongside my medical journey, I've developed freelance experience in website design, Canva-based graphics, logo design and medical content creation.</p><a class="btn" href="#journey">Explore my journey ↗</a></div></div></section>
+<article class="project-card">
+<a class="project-preview" href="https://aura-beauty-studio.komalkalam2.workers.dev/" target="_blank" rel="noopener" aria-label="View Aura Beauty Studio website">
+<img src="aura-preview.jpg" alt="Aura Beauty Studio website homepage preview" loading="lazy">
+</a>
+<div class="project-info">
+<div class="project-meta">Beauty & Wellness · Website</div>
+<h3>Aura Beauty Studio</h3>
+<p>A beauty studio website designed to introduce the brand, present its services and make it easier for visitors to enquire.</p>
+<div class="project-actions"><a class="btn" href="https://aura-beauty-studio.komalkalam2.workers.dev/" target="_blank" rel="noopener">View live website ↗</a></div>
+<div class="project-note">Website showcase project</div>
+</div>
+</article>
 
-<section class="journey" id="journey"><div class="wrap">
-<div class="section-head"><div class="kicker">Journey & experience</div><h2>Medicine meets creativity.</h2><p>A multidisciplinary journey shaped by medical education, independent freelance work and a passion for thoughtful digital design.</p></div>
+<article class="project-card">
+<a class="project-preview" href="https://sunshine-multispeciality.vercel.app/" target="_blank" rel="noopener" aria-label="View Sunshine Multispeciality website">
+<img src="sunshine-preview.jpg" alt="Sunshine Multispeciality website homepage preview" loading="lazy">
+</a>
+<div class="project-info">
+<div class="project-meta">Healthcare · Website</div>
+<h3>Sunshine Multispeciality</h3>
+<p>A healthcare website concept that helps visitors explore the centre, understand its services and find ways to get in touch.</p>
+<div class="project-actions"><a class="btn" href="https://sunshine-multispeciality.vercel.app/" target="_blank" rel="noopener">View live website ↗</a></div>
+<div class="project-note">Website showcase project</div>
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
+<!-- NEW CLIENT REVIEWS -->
+<section class="reviews" id="reviews">
+<div class="wrap">
+
+<div class="section-head">
+<div class="kicker">Client testimonials</div>
+<h2>Kind words & experiences</h2>
+<p>Every project is an opportunity to create something meaningful. Here's what clients have to say.</p>
+</div>
+
+<div class="review-grid">
+
+<article class="review-card">
+<div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+<blockquote>
+"Komal understood our requirements and created a clean, professional website that represents our business beautifully."
+</blockquote>
+<div class="reviewer">
+<div class="reviewer-avatar">A</div>
+<div>
+<h3>Aura Beauty Studio</h3>
+<span>Website project</span>
+</div>
+</div>
+</article>
+
+<article class="review-card">
+<div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+<blockquote>
+"The design is simple, modern and easy to navigate. The overall presentation gives visitors a much better experience."
+</blockquote>
+<div class="reviewer">
+<div class="reviewer-avatar">S</div>
+<div>
+<h3>Sunshine Multispeciality</h3>
+<span>Website project</span>
+</div>
+</div>
+</article>
+
+<article class="review-card">
+<div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+<blockquote>
+"Professional communication, thoughtful design and attention to detail made the entire process smooth."
+</blockquote>
+<div class="reviewer">
+<div class="reviewer-avatar">K</div>
+<div>
+<h3>Client Feedback</h3>
+<span>Creative project</span>
+</div>
+</div>
+</article>
+
+</div>
+
+<p class="review-disclaimer">Replace these sample testimonials with genuine client feedback and ratings before presenting them as customer reviews.</p>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+<div class="wrap about-grid">
+<div class="about-card">
+<img class="about-photo" src="komal.jpg" alt="Komal Kalam">
+<div class="about-overlay">
+<small>Medical graduate & creative web designer</small>
+<div class="photo-caption">Komal Kalam</div>
+</div>
+</div>
+<div class="about-text">
+<div class="kicker">A little about me</div>
+<h2>Hi, I'm Komal Kalam.</h2>
+<p>I'm an FMGE-qualified medical graduate from Caspian University, Kazakhstan, with a creative interest in web design and digital communication. I enjoy bringing together structured thinking, visual creativity and practical problem-solving to create clear, user-friendly digital experiences.</p>
+<p>Alongside my medical journey, I've developed freelance experience in website design, Canva-based graphics, logo design and medical content creation.</p>
+<a class="btn" href="#journey">Explore my journey ↗</a>
+</div>
+</div>
+</section>
+
+<!-- JOURNEY -->
+<section class="journey" id="journey">
+<div class="wrap">
+
+<div class="section-head">
+<div class="kicker">Journey & experience</div>
+<h2>Medicine meets creativity.</h2>
+<p>A multidisciplinary journey shaped by medical education, independent freelance work and a passion for thoughtful digital design.</p>
+</div>
+
 <p class="journey-intro">I bring a combination of analytical thinking, visual communication and hands-on creative experience to every project.</p>
+
 <div class="journey-grid">
-<div class="journey-card"><h3>Education & medical journey</h3>
-<div class="journey-item"><strong>MBBS — Caspian University</strong><span>Kazakhstan</span><p>Medical education with a foundation in clinical knowledge, research-oriented thinking and patient-focused communication.</p></div>
-<div class="journey-item"><strong>FMGE — Qualified</strong><span>India</span><p>Successfully qualified the Foreign Medical Graduate Examination. Currently awaiting internship counselling in India.</p></div>
+
+<div class="journey-card">
+<h3>Education & medical journey</h3>
+<div class="journey-item">
+<strong>MBBS — Caspian University</strong>
+<span>Kazakhstan</span>
+<p>Medical education with a foundation in clinical knowledge, research-oriented thinking and patient-focused communication.</p>
 </div>
-<div class="journey-card"><h3>Freelance & creative experience</h3>
-<div class="journey-item"><strong>Freelance Creative Work</strong><span>8–9 months</span><p>Hands-on freelance experience creating digital designs and visual content for online presentation.</p></div>
-<div class="journey-item"><strong>Website & visual design</strong><span>Independent projects</span><p>Creating responsive website experiences, Canva graphics, logo concepts and brand visuals.</p></div>
-<div class="journey-item"><strong>Medical content creation</strong><span>Healthcare communication</span><p>Developing and presenting medical information in clear, accessible digital content.</p></div>
+<div class="journey-item">
+<strong>FMGE — Qualified</strong>
+<span>India</span>
+<p>Successfully qualified the Foreign Medical Graduate Examination. Currently awaiting internship counselling in India.</p>
 </div>
 </div>
+
+<div class="journey-card">
+<h3>Freelance & creative experience</h3>
+<div class="journey-item">
+<strong>Freelance Creative Work</strong>
+<span>8–9 months</span>
+<p>Hands-on freelance experience creating digital designs and visual content for online presentation.</p>
+</div>
+<div class="journey-item">
+<strong>Website & visual design</strong>
+<span>Independent projects</span>
+<p>Creating responsive website experiences, Canva graphics, logo concepts and brand visuals.</p>
+</div>
+<div class="journey-item">
+<strong>Medical content creation</strong>
+<span>Healthcare communication</span>
+<p>Developing and presenting medical information in clear, accessible digital content.</p>
+</div>
+</div>
+
+</div>
+
 <div class="achievement-grid">
 <div class="achievement"><div class="symbol">🎓</div><strong>MBBS Education</strong><p>Caspian University, Kazakhstan</p></div>
 <div class="achievement"><div class="symbol">✓</div><strong>FMGE Qualified</strong><p>Internship counselling awaited</p></div>
 <div class="achievement"><div class="symbol">✦</div><strong>Freelance Experience</strong><p>8–9 months of creative work</p></div>
 <div class="achievement"><div class="symbol">✧</div><strong>Creative Portfolio</strong><p>Websites, logos & digital content</p></div>
 </div>
-<div class="journey-card" style="margin-top:22px"><h3>Skills & creative toolkit</h3><div class="skill-list"><span>Website Design</span><span>Responsive Design</span><span>Canva</span><span>Logo Design</span><span>Visual Branding</span><span>Medical Content Creation</span><span>Digital Content</span><span>Creative Communication</span></div></div>
-</div></section>
 
-<section id="process"><div class="wrap"><div class="section-head"><div class="kicker">How it works</div><h2>A simple process, from idea to launch</h2><p>Clear steps and communication throughout your website project.</p></div><div class="steps">
-<article class="step"><div class="num">01 / DISCOVER</div><h3>Understand your business</h3><p>We discuss your goals, audience, required pages, content and design direction.</p></article>
-<article class="step"><div class="num">02 / DESIGN & BUILD</div><h3>Bring the website to life</h3><p>I create the layout, build the pages and make sure the experience works across devices.</p></article>
-<article class="step"><div class="num">03 / LAUNCH</div><h3>Review and go live</h3><p>We review the website together, make agreed refinements and prepare it for launch.</p></article>
-</div></div></section>
+<div class="journey-card" style="margin-top:22px">
+<h3>Skills & creative toolkit</h3>
+<div class="skill-list">
+<span>Website Design</span>
+<span>Responsive Design</span>
+<span>Canva</span>
+<span>Logo Design</span>
+<span>Visual Branding</span>
+<span>Medical Content Creation</span>
+<span>Digital Content</span>
+<span>Creative Communication</span>
+</div>
+</div>
 
-<section id="contact"><div class="wrap"><div class="cta"><div class="kicker" style="color:#dbeafe">Have a project in mind?</div><h2>Let's create your online presence.</h2><p>Tell me a little about your business and what you need. I'll get back to you to discuss the next steps.</p><a class="btn" href="mailto:Komalkalam2@gmail.com?subject=Website%20project%20enquiry">Start a conversation ↗</a></div></div></section>
+</div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+<div class="wrap">
+<div class="section-head">
+<div class="kicker">How it works</div>
+<h2>A simple process, from idea to launch</h2>
+<p>Clear steps and communication throughout your website project.</p>
+</div>
+
+<div class="steps">
+<article class="step">
+<div class="num">01 / DISCOVER</div>
+<h3>Understand your business</h3>
+<p>We discuss your goals, audience, required pages, content and design direction.</p>
+</article>
+<article class="step">
+<div class="num">02 / DESIGN & BUILD</div>
+<h3>Bring the website to life</h3>
+<p>I create the layout, build the pages and make sure the experience works across devices.</p>
+</article>
+<article class="step">
+<div class="num">03 / LAUNCH</div>
+<h3>Review and go live</h3>
+<p>We review the website together, make agreed refinements and prepare it for launch.</p>
+</article>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<div class="wrap">
+<div class="cta">
+<div class="kicker" style="color:#dbeafe">Have a project in mind?</div>
+<h2>Let's create your online presence.</h2>
+<p>Tell me a little about your business and what you need. I'll get back to you to discuss the next steps.</p>
+<a class="btn" href="mailto:Komalkalam2@gmail.com?subject=Website%20project%20enquiry">Start a conversation ↗</a>
+</div>
+</div>
+</section>
+
 </main>
-<footer><div class="wrap foot"><div>© <span id="year"></span> Komal Kalam. All rights reserved.</div><div class="social-icons">
+
+<!-- FOOTER -->
+<footer>
+<div class="wrap foot">
+<div>© <span id="year"></span> Komal Kalam. All rights reserved.</div>
+
+<div class="social-icons">
+
 <a href="https://instagram.com/kalam_komal" target="_blank" rel="noopener" aria-label="Instagram">
-<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+<svg viewBox="0 0 24 24" aria-hidden="true">
+<rect x="3" y="3" width="18" height="18" rx="5"/>
+<circle cx="12" cy="12" r="4"/>
+<circle cx="17.5" cy="6.5" r="1"/>
+</svg>
 </a>
+
 <a href="mailto:Komalkalam2@gmail.com" aria-label="Email Komal">
-<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+<svg viewBox="0 0 24 24" aria-hidden="true">
+<rect x="2.5" y="4.5" width="19" height="15" rx="2"/>
+<path d="m3 6 9 7 9-7"/>
+</svg>
 </a>
+
 <a href="https://wa.me/919521686747" target="_blank" rel="noopener" aria-label="WhatsApp Komal">
-<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.7A8.5 8.5 0 1 1 20.5 11.5Z"/><path d="M8 8.5c.5 3 2.5 5 5.5 6l1.3-1.3-2-1-1 1c-1.2-.5-2-1.3-2.5-2.5l1-1-1-2Z"/></svg>
+<svg viewBox="0 0 24 24" aria-hidden="true">
+<path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.7A8.5 8.5 0 1 1 20.5 11.5Z"/>
+<path d="M8 8.5c.5 3 2.5 5 5.5 6l1.3-1.3-2-1-1 1c-1.2-.5-2-1.3-2.5-2.5l1-1-1-2Z"/>
+</svg>
 </a>
-</div></div></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+
+</div>
+</div>
+</footer>
+
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+
 </body>
 </html>
