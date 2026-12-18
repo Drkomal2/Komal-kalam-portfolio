@@ -239,57 +239,24 @@ transform:translateY(-5px);
 box-shadow:0 20px 42px rgba(20,45,90,.11);
 }
 .project-preview {
-min-height:245px;
-display:flex;
-align-items:center;
-justify-content:center;
-padding:28px;
-}
-.project-preview.aura {
-background:linear-gradient(135deg,#f4e5dc,#d9b9aa);
-}
-.project-preview.sunshine {
-background:linear-gradient(135deg,#eaf5ff,#b9d9f5);
-}
-.preview-window {
+display:block;
 width:100%;
-background:rgba(255,255,255,.95);
-border-radius:12px;
-padding:18px;
-box-shadow:0 18px 45px rgba(30,50,80,.16);
+padding:0;
+overflow:hidden;
+background:#f4f7fc;
 }
-.preview-bar {
-display:flex;
-justify-content:space-between;
-border-bottom:1px solid #edf0f5;
-padding-bottom:10px;
-font-size:9px;
-font-weight:800;
+.project-preview img {
+display:block;
+width:100%;
+height:auto;
+aspect-ratio:16 / 9;
+object-fit:cover;
+object-position:top center;
+transition:transform .35s;
 }
-.preview-nav {font-size:8px;color:#8290a2}
-.preview-hero {padding:22px 8px}
-.preview-kicker {
-font-size:9px;
-font-weight:800;
-color:#a56f58;
-text-transform:uppercase;
+.project-card:hover .project-preview img {
+transform:scale(1.025);
 }
-.sunshine .preview-kicker {color:#2875b9}
-.preview-headline {
-font-size:28px;
-font-weight:850;
-line-height:1.05;
-margin:10px 0;
-}
-.preview-sub {font-size:10px;color:#778497}
-.preview-pills {display:flex;gap:7px;margin-top:15px}
-.preview-pills span {
-height:7px;
-width:42px;
-border-radius:20px;
-background:#ead8ce;
-}
-.sunshine .preview-pills span {background:#d5e8f8}
 .project-info {padding:24px}
 .project-meta {
 color:var(--blue);
@@ -483,21 +450,8 @@ section {padding:64px 0}
 
 <!-- AURA BEAUTY STUDIO -->
 <article class="project-card">
-<a href="https://aura-beauty-studio.komalkalam2.workers.dev/" target="_blank" rel="noopener">
-<div class="project-preview aura">
-<div class="preview-window">
-<div class="preview-bar">
-<span>AURA BEAUTY STUDIO</span>
-<span class="preview-nav">HOME · SERVICES · CONTACT</span>
-</div>
-<div class="preview-hero">
-<div class="preview-kicker">Feel beautiful. Feel confident.</div>
-<div class="preview-headline">Your moment<br>of self-care.</div>
-<div class="preview-sub">Beauty, care and confidence in one place.</div>
-<div class="preview-pills"><span></span><span></span><span></span></div>
-</div>
-</div>
-</div>
+<a class="project-preview" href="https://aura-beauty-studio.komalkalam2.workers.dev/" target="_blank" rel="noopener" aria-label="View Aura Beauty Studio website">
+<img src="aura-preview.jpg" alt="Aura Beauty Studio website homepage preview" loading="lazy">
 </a>
 <div class="project-info">
 <div class="project-meta">Beauty & Wellness · Website</div>
@@ -512,21 +466,8 @@ section {padding:64px 0}
 
 <!-- SUNSHINE MULTISPECIALITY -->
 <article class="project-card">
-<a href="https://sunshine-multispeciality.vercel.app/" target="_blank" rel="noopener">
-<div class="project-preview sunshine">
-<div class="preview-window">
-<div class="preview-bar">
-<span>SUNSHINE MULTISPECIALITY</span>
-<span class="preview-nav">HOME · DOCTORS · CONTACT</span>
-</div>
-<div class="preview-hero">
-<div class="preview-kicker">Care you can trust</div>
-<div class="preview-headline">Your health,<br>our priority.</div>
-<div class="preview-sub">A welcoming digital experience for patients and families.</div>
-<div class="preview-pills"><span></span><span></span><span></span></div>
-</div>
-</div>
-</div>
+<a class="project-preview" href="https://sunshine-multispeciality.vercel.app/" target="_blank" rel="noopener" aria-label="View Sunshine Multispeciality website">
+<img src="sunshine-preview.jpg" alt="Sunshine Multispeciality website homepage preview" loading="lazy">
 </a>
 <div class="project-info">
 <div class="project-meta">Healthcare · Website</div>
