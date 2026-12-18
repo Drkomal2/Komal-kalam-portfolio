@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Komal Kalam is a web designer creating clean, responsive websites for businesses, restaurants and personal brands.">
+  <title>Komal Kalam | Web Designer</title>
+  <style>
+    :root{--blue:#2563eb;--blue-dark:#1746b2;--ink:#14213d;--muted:#64748b;--line:#e7edf5;--pale:#f3f7ff;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(231,237,245,.9)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:-.7px;font-size:20px}.brand span{color:var(--blue)}
+    .navlinks{display:flex;gap:30px;align-items:center;color:#475569;font-size:14px;font-weight:600}.navlinks a:hover{color:var(--blue)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:10px;background:var(--blue);color:white;font-size:14px;font-weight:700;box-shadow:0 8px 20px rgba(37,99,235,.16);transition:.2s}.btn:hover{background:var(--blue-dark);transform:translateY(-2px)}
+    .btn.secondary{background:white;color:var(--ink);border:1px solid var(--line);box-shadow:none}.btn.secondary:hover{border-color:#b8cdfa;color:var(--blue)}
+    .hero{padding:94px 0 86px;background:radial-gradient(circle at 82% 22%,#eaf1ff 0,transparent 30%),linear-gradient(180deg,#fff 0%,#fbfdff 100%);overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:58px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--blue);font-size:12px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}.dot{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 5px #dcfce7}
+    h1{font-size:clamp(42px,6vw,68px);line-height:1.05;letter-spacing:-3.4px;margin:22px 0 20px;color:#10203d}h1 em{font-style:normal;color:var(--blue)}.lead{font-size:18px;color:var(--muted);max-width:570px;margin:0 0 30px}.actions{display:flex;gap:12px;flex-wrap:wrap}
+    .hero-note{margin-top:27px;color:#8491a5;font-size:12px}.visual{position:relative;min-height:390px;display:grid;place-items:center}.orb{position:absolute;width:340px;height:340px;border-radius:50%;background:linear-gradient(145deg,#e8f0ff,#f8fbff);border:1px solid #e1eaff}
+    .mock{position:relative;width:min(390px,100%);background:#fff;border:1px solid #e5ebf5;border-radius:18px;box-shadow:0 28px 70px rgba(27,55,105,.14);padding:18px;transform:rotate(2deg)}
+    .mock-top{display:flex;gap:5px;margin-bottom:18px}.mock-top i{width:7px;height:7px;border-radius:50%;background:#d7dfeb}.mock-screen{border-radius:12px;background:#f4f7fc;padding:22px;min-height:245px}
+    .mock-label{font-size:9px;color:var(--blue);font-weight:800;letter-spacing:1px}.mock-title{font-size:27px;line-height:1.1;font-weight:800;letter-spacing:-1px;margin:13px 0 10px}.mock-copy{font-size:10px;color:#748198;max-width:210px}.mock-button{display:inline-block;margin-top:16px;background:var(--blue);color:white;padding:8px 12px;border-radius:5px;font-size:9px;font-weight:700}
+    .mock-cards{display:flex;gap:9px;margin-top:20px}.mock-cards span{height:58px;flex:1;border-radius:7px;background:linear-gradient(135deg,#dce8ff,#f8fbff);border:1px solid #e4ebf8}.float{position:absolute;background:white;border:1px solid var(--line);padding:12px 15px;border-radius:12px;box-shadow:0 12px 35px rgba(27,55,105,.1);font-size:12px;font-weight:700}.float.one{left:-8px;bottom:50px}.float.two{right:-5px;top:52px}.float b{color:var(--blue);font-size:16px}
+    section{padding:82px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 44px}.kicker{color:var(--blue);font-size:12px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase}.section-head h2{font-size:clamp(30px,4vw,42px);letter-spacing:-1.6px;line-height:1.15;margin:12px 0}.section-head p{color:var(--muted);margin:0}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{padding:27px;border:1px solid var(--line);border-radius:15px;background:white;transition:.2s}.service:hover{transform:translateY(-4px);box-shadow:0 16px 35px rgba(20,45,90,.07);border-color:#cbdafa}.ico{width:45px;height:45px;display:grid;place-items:center;background:var(--pale);border-radius:12px;color:var(--blue);font-size:21px}.service h3{margin:18px 0 8px;font-size:18px}.service p{margin:0;color:var(--muted);font-size:14px}
+    .about{background:#f7f9fd}.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:center}.about-card{position:relative;overflow:hidden;background:#eaf1ff;border-radius:20px;min-height:390px;padding:0;color:white;display:flex;align-items:flex-end;box-shadow:0 20px 45px rgba(37,99,235,.18)}.about-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%}.about-overlay{position:relative;width:100%;padding:28px;background:linear-gradient(transparent,rgba(10,30,65,.78));z-index:1}.about-card .initials{display:none}.about-card small{color:#fff;opacity:1;letter-spacing:1px;text-transform:uppercase;font-weight:700}.about-card .photo-caption{font-size:22px;font-weight:800;margin-top:8px}.about-card .initials{font-size:78px;font-weight:800;letter-spacing:-7px;line-height:1}.about-card small{opacity:.8;letter-spacing:1px;text-transform:uppercase}.about-text h2{font-size:36px;letter-spacing:-1.5px;margin:10px 0 16px}.about-text p{color:var(--muted)}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:24px;border:1px solid var(--line);border-radius:14px}.num{font-size:12px;color:var(--blue);font-weight:800;letter-spacing:1px}.step h3{margin:10px 0 7px}.step p{font-size:14px;color:var(--muted);margin:0}
+    .cta{background:linear-gradient(120deg,#1746b2,#3478ef);color:white;border-radius:22px;padding:54px;text-align:center}.cta h2{font-size:clamp(30px,4vw,42px);letter-spacing:-1.5px;margin:0 0 12px}.cta p{color:#dbeafe;margin:0 auto 25px;max-width:570px}.cta .btn{background:white;color:#1746b2;box-shadow:none}
+    footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center}.social{display:flex;gap:18px}.social a:hover{color:var(--blue)}
+    @media(max-width:800px){.hero{padding:65px 0}.hero-grid,.about-grid{grid-template-columns:1fr;gap:30px}.visual{min-height:340px}.orb{width:290px;height:290px}.services{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:1fr}.about-card{min-height:300px}}
+    @media(max-width:560px){.wrap{width:min(100% - 32px,1120px)}.nav{height:66px}.navlinks{gap:14px;font-size:12px}.navlinks a:not(.btn){display:none}.navlinks .btn{padding:10px 13px}.hero-grid{gap:12px}h1{letter-spacing:-2px}.lead{font-size:16px}.visual{min-height:300px}.mock{max-width:330px}.mock-screen{min-height:210px}.float.one{left:-3px;bottom:20px}.float.two{right:-3px;top:20px}section{padding:64px 0}.services{grid-template-columns:1fr}.cta{padding:38px 22px}.foot{flex-direction:column;text-align:center}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home">Komal <span>Kalam.</span></a>
+    <nav class="navlinks" aria-label="Main navigation">
+      <a href="#services">Services</a><a href="#about">About</a><a href="#process">Process</a>
+      <a class="btn" href="#contact">Let's talk</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> Available for new projects</div>
+        <h1>Thoughtful websites.<br><em>Stronger businesses.</em></h1>
+        <p class="lead">I design clean, modern and mobile-friendly websites that help businesses make a confident first impression and turn visitors into enquiries.</p>
+        <div class="actions"><a class="btn" href="#contact">Discuss your project ↗</a><a class="btn secondary" href="#services">Explore services</a></div>
+        <div class="hero-note">WEB DESIGN · RESPONSIVE DEVELOPMENT · DIGITAL EXPERIENCES</div>
+      </div>
+      <div class="visual" aria-label="Illustration of a website design preview">
+        <div class="orb"></div>
+        <div class="mock"><div class="mock-top"><i></i><i></i><i></i></div><div class="mock-screen"><div class="mock-label">YOUR BUSINESS, ONLINE</div><div class="mock-title">Make a great<br>first impression.</div><div class="mock-copy">A clear, beautiful website built around your business and your customers.</div><span class="mock-button">Explore more</span><div class="mock-cards"><span></span><span></span><span></span></div></div></div>
+        <div class="float one"><b>100%</b><br>Responsive layouts</div><div class="float two">Designed for <b>people</b></div>
+      </div>
+    </div>
+  </section>
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">What I do</div><h2>Websites designed around your goals</h2><p>From a first online presence to a focused landing page, I create practical digital experiences for growing businesses.</p></div>
+      <div class="services">
+        <article class="service"><div class="ico">⌂</div><h3>Business Websites</h3><p>Professional websites that explain what you do, build trust and make it easy for customers to reach you.</p></article>
+        <article class="service"><div class="ico">♧</div><h3>Restaurant Websites</h3><p>Showcase your menu, food, location and contact details in a polished, mobile-friendly experience.</p></article>
+        <article class="service"><div class="ico">▤</div><h3>Landing Pages</h3><p>Focused pages for a product, service or campaign, designed around one clear next step.</p></article>
+        <article class="service"><div class="ico">✧</div><h3>Portfolio Websites</h3><p>Present your work, experience and personality with a clean and memorable online portfolio.</p></article>
+        <article class="service"><div class="ico">▣</div><h3>Mobile-First Design</h3><p>Layouts that look and work smoothly across phones, tablets and desktop screens.</p></article>
+        <article class="service"><div class="ico">↗</div><h3>Contact Integrations</h3><p>Simple ways for customers to call, message on WhatsApp, find your location or send an enquiry.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div class="about-card"><img class="about-photo" src="komal.jpg" alt="Komal Kalam"><div class="about-overlay"><small>Web designer & digital creative</small><div class="photo-caption">Komal Kalam</div></div></div>
+      <div class="about-text"><div class="kicker">A little about me</div><h2>Hi, I'm Komal Kalam.</h2><p>I work with businesses and individuals to create websites that are clear, professional and easy to use. My approach starts with understanding your goals, your customers and what your website needs to achieve.</p><p>Whether you need a restaurant website, a business homepage or a personal portfolio, I'll help shape the idea into a polished online experience.</p><a class="btn" href="#contact">Let's work together ↗</a></div>
+    </div>
+  </section>
+  <section id="process">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">How it works</div><h2>A simple process, from idea to launch</h2><p>Clear steps and communication throughout your website project.</p></div>
+      <div class="steps">
+        <article class="step"><div class="num">01 / DISCOVER</div><h3>Understand your business</h3><p>We discuss your goals, audience, required pages, content and design direction.</p></article>
+        <article class="step"><div class="num">02 / DESIGN & BUILD</div><h3>Bring the website to life</h3><p>I create the layout, build the pages and make sure the experience works across devices.</p></article>
+        <article class="step"><div class="num">03 / LAUNCH</div><h3>Review and go live</h3><p>We review the website together, make agreed refinements and prepare it for launch.</p></article>
+      </div>
+    </div>
+  </section>
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta"><div class="kicker" style="color:#dbeafe">Have a project in mind?</div><h2>Let's create your online presence.</h2><p>Tell me a little about your business and what you need. I'll get back to you to discuss the next steps.</p><a class="btn" id="emailCta" href="mailto:Komalkalam2@gmail.com?subject=Website%20project%20enquiry">Start a conversation ↗</a></div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot"><div>© <span id="year"></span> Komal Kalam. All rights reserved.</div><div class="social"><a id="instagramLink" href="https://instagram.com/kalam_komal" target="_blank" rel="noopener">Instagram</a><a id="whatsappLink" href="https://wa.me/919521686747" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:Komalkalam2@gmail.com">Email</a></div></div></footer>
+<script>
+  // Replace the placeholders below with Komal's real contact details before publishing.
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
