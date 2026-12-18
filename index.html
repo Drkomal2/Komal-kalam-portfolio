@@ -20,7 +20,11 @@ section{padding:82px 0}.section-head{text-align:center;max-width:680px;margin:0 
 .journey{background:linear-gradient(180deg,#f8faff 0%,#fff 100%)}.journey-intro{max-width:760px;margin:-18px auto 38px;text-align:center;color:var(--muted)}.journey-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.journey-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:27px;box-shadow:0 12px 32px rgba(20,45,90,.045)}.journey-card h3{margin:0 0 18px;font-size:20px}.journey-item{position:relative;padding:0 0 20px 22px;border-left:2px solid #dbeafe;margin-left:7px}.journey-item:last-child{padding-bottom:0}.journey-item:before{content:"";position:absolute;left:-7px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 4px #eff6ff}.journey-item strong{display:block;font-size:15px}.journey-item span{display:block;color:var(--blue);font-size:12px;font-weight:700;margin:3px 0 5px}.journey-item p{margin:0;color:var(--muted);font-size:13px}.achievement-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}.achievement{padding:20px;border:1px solid var(--line);border-radius:15px;background:#fff}.achievement .symbol{width:40px;height:40px;display:grid;place-items:center;border-radius:11px;background:var(--pale);color:var(--blue);font-size:19px;margin-bottom:13px}.achievement strong{display:block;font-size:15px}.achievement p{font-size:12px;color:var(--muted);margin:5px 0 0}.skill-list{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}.skill-list span{padding:8px 12px;border-radius:30px;background:#eff6ff;color:#2456b7;font-size:12px;font-weight:700}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:24px;border:1px solid var(--line);border-radius:14px}.num{font-size:12px;color:var(--blue);font-weight:800}.step p{font-size:14px;color:var(--muted)}
 .cta{background:linear-gradient(120deg,#1746b2,#3478ef);color:white;border-radius:22px;padding:54px;text-align:center}.cta h2{font-size:clamp(30px,4vw,42px);margin:0 0 12px}.cta p{color:#dbeafe;margin:0 auto 25px;max-width:570px}.cta .btn{background:white;color:#1746b2}
-footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center}.social{display:flex;gap:18px}
+footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center}.social-icons{display:flex;align-items:center;gap:14px}
+.social-icons a{width:44px;height:44px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;background:#fff;transition:.2s}
+.social-icons a:hover{background:var(--blue);border-color:var(--blue);transform:translateY(-4px)}
+.social-icons svg{width:21px;height:21px;fill:none;stroke:var(--blue);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.social-icons a:hover svg{stroke:#fff}
 @media(max-width:800px){.hero{padding:65px 0}.hero-grid,.about-grid{grid-template-columns:1fr;gap:30px}.visual{min-height:340px}.orb{width:290px;height:290px}.services{grid-template-columns:repeat(2,1fr)}.projects{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.about-card{min-height:300px}.achievement-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.wrap{width:calc(100% - 32px)}.nav{min-height:66px}.navlinks{gap:12px;font-size:12px}.navlinks a:not(.btn){display:none}.navlinks .btn{padding:10px 13px}h1{letter-spacing:-2px}.lead{font-size:16px}.visual{min-height:300px}.mock{max-width:330px}section{padding:64px 0}.services{grid-template-columns:1fr}.cta{padding:38px 22px}.foot{flex-direction:column;text-align:center}.journey-grid{grid-template-columns:1fr}.achievement-grid{grid-template-columns:1fr 1fr}.journey-card{padding:22px}}
 </style>
@@ -91,7 +95,17 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 
 <section id="contact"><div class="wrap"><div class="cta"><div class="kicker" style="color:#dbeafe">Have a project in mind?</div><h2>Let's create your online presence.</h2><p>Tell me a little about your business and what you need. I'll get back to you to discuss the next steps.</p><a class="btn" href="mailto:Komalkalam2@gmail.com?subject=Website%20project%20enquiry">Start a conversation ↗</a></div></div></section>
 </main>
-<footer><div class="wrap foot"><div>© <span id="year"></span> Komal Kalam. All rights reserved.</div><div class="social"><a href="https://instagram.com/kalam_komal" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/919521686521" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:Komalkalam2@gmail.com">Email</a></div></div></footer>
+<footer><div class="wrap foot"><div>© <span id="year"></span> Komal Kalam. All rights reserved.</div><div class="social-icons">
+<a href="https://instagram.com/kalam_komal" target="_blank" rel="noopener" aria-label="Instagram">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+</a>
+<a href="mailto:Komalkalam2@gmail.com" aria-label="Email Komal">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+</a>
+<a href="https://wa.me/919521686747" target="_blank" rel="noopener" aria-label="WhatsApp Komal">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.7A8.5 8.5 0 1 1 20.5 11.5Z"/><path d="M8 8.5c.5 3 2.5 5 5.5 6l1.3-1.3-2-1-1 1c-1.2-.5-2-1.3-2.5-2.5l1-1-1-2Z"/></svg>
+</a>
+</div></div></footer>
 <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body>
 </html>
